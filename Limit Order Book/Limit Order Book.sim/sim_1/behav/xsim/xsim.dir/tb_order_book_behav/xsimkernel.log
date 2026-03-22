@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_order_book_behav/xsimk.exe -simmode gui -wdb tb_order_book_behav.wdb -simrunnum 0 -socket 58000
+Design successfully loaded
+Design Loading Memory Usage: 11844 KB (Peak: 11844 KB)
+Design Loading CPU Usage: 46 ms

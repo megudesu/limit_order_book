@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Limit Order Book.srcs/sources_1/new/order_book.vhd" \
+"../../../../Limit Order Book.srcs/sim_1/new/tb_order_book.vhd" \
+
+# Do not sort compile order
+nosort
